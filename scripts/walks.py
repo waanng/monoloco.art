@@ -6,13 +6,39 @@ BIKE = '''<svg class="bike" viewBox="0 0 220 90" aria-hidden="true" fill="none" 
 </svg>'''
 
 
+def widths(key):
+    if key == 7340:
+        return (160, 320, 440)
+    if key in (7402, 7420):
+        return (480, 760, 1080)
+    if key == 7359:
+        return (400, 640, 820)
+    return (360, 540, 760)
+
+
 def render(detail, assets, english):
     def t(zh, en):
         return en if english else zh
 
     src = assets+'assets/walks/'
     def photo(key, zh, en, eager=False):
-        return f'<img src="{src}{key}.webp" alt="{t(zh,en)}" loading="{"eager" if eager else "lazy"}">'
+        variants = widths(key)
+        candidates = ', '.join(f'{src}{key}-{w}.webp {w}w' for w in variants)
+        if key == 7402:
+            sizes = '(max-width:760px) 90vw, min(55vw, 710px)'
+        elif key == 7340:
+            sizes = '(max-width:760px) 24vw, min(15vw, 190px)'
+        elif key in (7359,7420):
+            sizes = 'auto, (max-width:760px) 90vw, min(55vw, 720px)'
+        else:
+            sizes = 'auto, (max-width:760px) 46vw, min(34vw, 460px)'
+        height = 300 if key in (7402,7599,7621,7645) else 400
+        loading = 'loading="eager"' if eager else 'loading="lazy"'
+        if key == 7402:
+            loading += ' fetchpriority="high"'
+        return (f'<img src="{src}{key}-{variants[1]}.webp" srcset="{candidates}" '
+                f'sizes="{sizes}" width="{variants[-1]}" height="{round(variants[-1]*height/300)}" '
+                f'alt="{t(zh,en)}" {loading} decoding="{"auto" if eager else "async"}">')
 
     name = t('一日溜达','A Day Out')
     title = t('法源寺没开门','Fayuan Temple Was Closed')
@@ -65,7 +91,7 @@ def render(detail, assets, english):
 <section id="draw" class="w-draw"><div><small>03　/　14:07</small>
 <h2>{t('把街景装进本子里','The street, on paper')}</h2>
 <p>{t('画完，举起来，和眼前的楼对一对。','Hold the drawing up to the building. How close did we get?')}</p></div>
-<div class="w-film"><video controls muted playsinline preload="metadata" src="{src}draw.mp4" aria-label="{t('现场速写','Sketching on location')}"></video>
+<div class="w-film"><video controls muted playsinline preload="none" poster="{src}draw.jpg" src="{src}draw.mp4" aria-label="{t('现场速写','Sketching on location')}"></video>
 {photo(7621,'圆弧建筑和手绘速写','A curved facade and its sketch')}{photo(7645,'速写本与实景同框','A drawing held up to the street')}</div></section>
 <section id="ride"><small>04　/　{t('下午','Afternoon')}</small><h2>{t('换辆车，接着逛。','On two wheels.')}</h2>
 <div class="w-ride">{photo(7420,'一起骑车的背影','Friends riding away')}{photo(7378,'举起相机的同行者','A friend behind the camera')}</div></section>
