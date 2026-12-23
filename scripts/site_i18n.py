@@ -167,3 +167,4 @@ class Translator(HTMLParser):
     def handle_comment(self,data):self.result.append('<!--'+data+'-->')
 def translate_html(content):
     parser=Translator();parser.feed(content);return ''.join(parser.result)
+COPY['一日溜达'] = 'A Day Out'

@@ -1,4 +1,4 @@
-"""Build the four-section monoloco static site from edited copy and selected media."""
+"""Build the monoloco static site from edited copy and selected media."""
 from pathlib import Path
 from html import escape as esc
 from datetime import datetime, timezone
@@ -19,7 +19,7 @@ DOORS = json.loads((ROOT / 'content/works.json').read_text())
 DOMAIN = (DOCS / 'CNAME').read_text().strip() if (DOCS / 'CNAME').exists() else ''
 BASE_PATH = '/' if DOMAIN else '/monoloco.art/'
 PUBLIC_URL = f'https://{DOMAIN}' if DOMAIN else 'https://waanng.github.io/monoloco.art'
-NAV = [('projects','艺术项目','Projects'),('workshops','动手工坊','Workshops'),('objects','文创作品','Products'),('about','关于我们','About')]
+NAV = [('projects','艺术项目','Projects'),('walks','一日溜达','A Day Out'),('workshops','动手工坊','Workshops'),('objects','文创作品','Products'),('about','关于我们','About')]
 OUTPUTS = {}
 LANG = 'zh-CN'
 CURRENT_PATH = 'index.html'
@@ -59,6 +59,8 @@ def page(title, description, body, base='./', current='', gallery=False, social_
     footnav=''.join(f'<a href="{url(slug+"/",base)}">{zh}</a>' for slug,zh,en in NAV)
     asset_base=assets(base)
     script=f'<script src="{asset_base}assets/js/gallery.js" defer></script>' if gallery else ''
+    if current == 'walks':
+        script += f'<link rel="stylesheet" href="{asset_base}assets/css/walks.css">'
     local_path=('en/' if LANG=='en' else '')+CURRENT_PATH
     counterpart=('' if LANG=='en' else 'en/')+CURRENT_PATH
     switch=posixpath.relpath(counterpart,posixpath.dirname(local_path) or '.')
@@ -226,7 +228,16 @@ def about():
     body=f'''<main id="main" class="wrap"><section class="about-head"><div><div class="eyebrow accent">ABOUT MONOLOCO / 关于我们</div><h1>三个人，<br>共同的目光<span class="accent">。</span></h1></div><div class="about-copy"><p>monoloco 始于 2017 年，从社区营造出发，逐渐走向策展、文创设计与持续的艺术实践。</p><p>我们用胶片、速写和手工本记录城市，也通过共同制作，让创作进入日常。影像可持续，是连接这些探索的一条线索。</p></div></section><section class="members" aria-label="三位成员">{people}</section><section class="chapter about-practice"><div class="chapter-heading"><div class="eyebrow accent">OUR PRACTICE</div><h2>从街区出发，<br>让创作继续发生。</h2><p>我们曾在胡同里做花园、办展览、记录行走，也尝试用一间快闪咖啡馆让人相遇。那些实践留下的线索，继续进入今天的作品、工坊与物件。</p></div><ul class="history-list">{history}</ul></section><section class="contact-section" id="contact"><div><div class="eyebrow accent">LET'S MAKE SOMETHING</div><h2>一起做些有意思的事。</h2><p>欢迎交流工坊邀请、文化空间合作、展览与文创设计。</p></div><div class="contact-handles"><div><span>小红书</span><strong>MONOLOCO</strong></div><div><span>微博</span><strong>MONOLOCO生活实验</strong></div><p>可在相应平台搜索以上账号名，与我们联系。</p></div></section></main>'''
     return page('关于我们 — monoloco','认识 LZ、KASA 和王安。monoloco 从社区营造出发，以摄影、速写、动手工坊与文创设计持续探索。',body,base,'about')
 
+def walk_page(detail):
+    from walks import render
+    base = '../../' if detail else '../'
+    title, description, body = render(detail, assets(base), LANG == 'en')
+    return page(title+' — monoloco', description, body, base, 'walks',
+                social_image='assets/walks/7402.webp')
+
 def render_locale():
+    emit('walks/index.html', lambda: walk_page(False))
+    emit('walks/fayuan/index.html', lambda: walk_page(True))
     emit('index.html', lambda: home())
     emit('projects/index.html', lambda: index_page('projects','艺术项目','ART PROJECTS','观察，记录，留下片刻。','从门头、土壤、城市与旅途出发，用摄影、速写和文字，留下与世界相遇的方式。',PROJECTS))
     emit('workshops/index.html', lambda: index_page('workshops','动手工坊','HANDS-ON WORKSHOPS','从观看，到一起动手。','把创作的方法带到一起。做一本手工本，尝试蓝晒，走近胶片显影，让自己的日常成为作品的起点。',WORKSHOPS))

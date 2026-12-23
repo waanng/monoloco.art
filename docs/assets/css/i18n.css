@@ -17,3 +17,6 @@ html[lang=en] .statement,html[lang=en] .about-copy,html[lang=en] .member p{line-
 .language-hint{display:flex;align-items:center;justify-content:flex-end;gap:20px;font-size:12px;padding-block:8px;border-bottom:1px solid var(--line)}
 .language-hint a{text-decoration:underline;text-underline-offset:4px}
 .language-hint button{border:0;background:transparent;font-size:20px;min-width:32px;min-height:32px;cursor:pointer}
+/* Keep five section links together on small screens. */
+@media(max-width:900px){.masthead .header-links nav,html[lang=en] .masthead .header-links nav{gap:12px;justify-content:space-between}.header-links{gap:14px}}
+@media(max-width:700px){.masthead .header-links nav,html[lang=en] .masthead .header-links nav{gap:3px}.masthead .header-links nav a,html[lang=en] .masthead .header-links nav a{font-size:clamp(10px,3.1vw,13px);white-space:nowrap}.footer-top nav{flex-wrap:wrap}}
