@@ -15,6 +15,6 @@
 
 /* Preserve the supplied bilingual title artwork in project cards and opening. */
 .card-projects .card-media[data-cover^="italy-cover-"] img{object-fit:contain}
-.project-cover{max-width:900px;margin:0 auto 56px}
+.project-cover{width:min(80%,420px);margin:0 auto 48px}
 .project-cover img{width:100%;height:auto}
 .project-cover figcaption{font-size:12px;color:var(--muted)}
