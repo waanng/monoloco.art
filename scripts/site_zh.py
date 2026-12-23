@@ -65,7 +65,21 @@ class ChinesePage(HTMLParser):
     def handle_comment(self, data):
         self.parts.append(f'<!--{data}-->')
 
+# Apply only to Chinese output, keeping English translation keys stable.
+SECTION_NAMES = {
+    '艺术项目': '玩点艺术',
+    '动手工坊': '动动手吧',
+    '文创作品': '造点物件',
+    '关于我们': '我们几个',
+}
+
 def localize_chinese_html(content):
     parser = ChinesePage()
     parser.feed(content)
-    return ''.join(parser.parts)
+    html = ''.join(parser.parts)
+    html = html.replace('以摄影、速写、动手工坊与文创设计', '以摄影、速写、手作工坊与文创设计')
+    html = html.replace('艺术项目、动手工坊与文创作品。', '玩点艺术、一日溜达、动动手吧、造点物件。')
+    html = html.replace('继续浏览艺术项目', '继续看作品').replace('浏览艺术项目', '玩点艺术')
+    for previous, name in SECTION_NAMES.items():
+        html = html.replace('返回' + previous, '返回「' + name + '」').replace(previous, name)
+    return html
