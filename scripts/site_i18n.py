@@ -167,4 +167,15 @@ class Translator(HTMLParser):
     def handle_comment(self,data):self.result.append('<!--'+data+'-->')
 def translate_html(content):
     parser=Translator();parser.feed(content);return ''.join(parser.result)
-COPY['一日溜达'] = 'A Day Out'
+COPY.update({
+    '艺术项目': 'Play',
+    '一日溜达': 'Wander',
+    '动手工坊': 'Craft',
+    '文创作品': 'Design',
+    '关于我们': 'Meet',
+    '艺术项目列表': 'Art projects',
+    '动手工坊列表': 'Workshops',
+    '文创作品列表': 'Designed objects',
+})
+for section in ('艺术项目', '动手工坊', '文创作品', '关于我们'):
+    COPY[section + ' — monoloco'] = COPY[section] + ' — monoloco'

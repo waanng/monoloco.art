@@ -40,7 +40,7 @@ def render(detail, assets, english):
                 f'sizes="{sizes}" width="{variants[-1]}" height="{round(variants[-1]*height/300)}" '
                 f'alt="{t(zh,en)}" {loading} decoding="{"auto" if eager else "async"}">')
 
-    name = t('一日溜达','A Day Out')
+    name = t('一日溜达','Wander')
     title = t('法源寺没开门','Fayuan Temple Was Closed')
     intro = t('带上相机、纸笔和几个朋友，出门溜达一天。','A camera, a sketchbook, a few friends and a day to wander.')
     date = t('北京 · 西城','Xicheng, Beijing')+'　/　2024.07.16'
