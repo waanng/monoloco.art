@@ -51,7 +51,7 @@ def image(key, base, eager=False, sizes='(max-width: 600px) calc(100vw - 40px), 
 def arrow_link(href, text):
     return f'<a class="arrow-link" href="{href}">{esc(text)} {ARROW}</a>'
 
-def page(title, description, body, base='./', current='', gallery=False):
+def page(title, description, body, base='./', current='', gallery=False, social_image='assets/images/four-doors/doors-01.jpg'):
     nav=''
     for slug,zh,en in NAV:
         active=' aria-current="page"' if current==slug else ''
@@ -86,7 +86,7 @@ def page(title, description, body, base='./', current='', gallery=False):
 <link rel="alternate" hreflang="zh-CN" href="{zh_url}">
 <link rel="alternate" hreflang="en" href="{en_url}">
 <link rel="alternate" hreflang="x-default" href="{zh_url}">
-<meta property="og:image" content="{PUBLIC_URL}/assets/images/four-doors/doors-01.jpg">
+<meta property="og:image" content="{PUBLIC_URL}/{social_image}">
 <link rel="icon" href="{asset_base}assets/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="{asset_base}assets/css/site.css">
 <link rel="stylesheet" href="{asset_base}assets/css/editorial.css">
@@ -132,20 +132,21 @@ def section_top(number,en,title,href=None,label=None):
 
 def home():
     base='./'
-    featured=['four-doors','qianmo','five-kilometers']
+    featured=['tuscany-sicily','qianmo','five-kilometers']
+    lead=next(p for p in PROJECTS if p['slug']=='tuscany-sicily')
     art=''.join(card(next(p for p in PROJECTS if p['slug']==slug),'projects',base,i+1) for i,slug in enumerate(featured))
     workshops=''.join(card(w,'workshops',base,i+1) for i,w in enumerate(WORKSHOPS))
     objects=''.join(card(o,'objects',base,i+1) for i,o in enumerate(OBJECTS))
     people=''.join(f'<a class="people-preview" href="./about/index.html#{p["image"]}">{image(p["image"],base)}<span>{p["name"]}</span></a>' for p in MEMBERS)
     body=f'''<main id="main">
-<section class="hero hero-four wrap"><div class="hero-copy"><div class="eyebrow">MONOLOCO / 艺术与生活实践</div><h1>看见日常，<br>一起创造<span class="stop">。</span></h1><p>用摄影与速写记录观察，<br>以手作和设计，让创作进入生活。</p>{arrow_link('./projects/index.html','浏览艺术项目')}</div><figure class="hero-art"><a class="art-link" href="./projects/four-doors/index.html" aria-label="进入四门集">{image('doors',base,True)}</a><figcaption><span>四门集 <span class="muted">/ 门之四重奏</span></span><span>SELECTED PROJECT</span></figcaption></figure></section>
+<section class="hero hero-four wrap"><div class="hero-copy"><div class="eyebrow">MONOLOCO / 艺术与生活实践</div><h1>看见日常，<br>一起创造<span class="stop">。</span></h1><p>用摄影与速写记录观察，<br>以手作和设计，让创作进入生活。</p>{arrow_link('./projects/index.html','浏览艺术项目')}</div><figure class="hero-art"><a class="art-link" href="./projects/{lead["slug"]}/index.html" aria-label="{esc(lead["title"])}">{image(lead["cover"],base,True)}</a><figcaption><span>{esc(lead["title"])} <span class="muted">/ LZ</span></span><span>SELECTED PROJECT</span></figcaption></figure></section>
 <div class="hero-meta wrap"><span>{"ART IN EVERYDAY LIFE" if LANG=="en" else "影像可持续 / IMAGE & EVERYDAY"}</span><span class="intro">三个人，从观察、记录到共同制作。</span><span>向下浏览 ↓</span></div>
 <section class="section featured wrap" id="works">{section_top('01','ART PROJECTS','艺术项目','./projects/index.html','全部项目')}<div class="cards-three">{art}</div></section>
 <section class="workshop-home"><div class="wrap section">{section_top('02','HANDS-ON WORKSHOPS','动手工坊','./workshops/index.html','了解工坊')}<p class="section-intro">从观看到动手。一起做一本本子，让光留下影子，走近胶片显影的过程。</p><div class="cards-three">{workshops}</div></div></section>
 <section class="section wrap">{section_top('03','PRODUCTS','文创作品','./objects/index.html','查看作品')}<p class="section-intro">让一幅画、一段旅程，成为可以带进日常的物件。</p><div class="cards-two">{objects}</div></section>
 <section class="collective-home"><div class="wrap collective-grid"><div><div class="eyebrow accent">04 / ABOUT US</div><h2>三个人，<br>共同的目光。</h2><p>monoloco 从社区营造出发，走向策展、创作与文创设计。以影像可持续为线索，在记录与制作之间持续探索。</p>{arrow_link('./about/index.html','认识我们')}</div><div class="people-previews">{people}</div></div></section>
 </main>'''
-    return page('monoloco — 艺术与生活实践','艺术项目、动手工坊与文创作品。monoloco 以摄影、速写、手工本和设计，记录日常并共同创造。',body)
+    return page('monoloco — 艺术与生活实践','艺术项目、动手工坊与文创作品。monoloco 以摄影、速写、手工本和设计，记录日常并共同创造。',body,social_image='assets/images/editorial/'+MEDIA[lead['cover']]['fallback'])
 
 def index_page(section,title,en,subtitle,intro,items):
     base='../'
@@ -170,14 +171,17 @@ def project_detail(project):
         for i,(key,caption) in enumerate(project['media']):
             figures+=media_figure(key,base,caption,i<2)
         paragraphs=''.join(f'<p>{p}</p>' for p in project['paragraphs'])
-        content=f'<div class="reading-intro"><p class="quote">{project["quote"]}</p><div>{paragraphs}</div></div><section class="gallery narrative-gallery" aria-label="{project["title"]}作品">{figures}</section>'
+        cover=media_figure(project['cover'],base,project['title'],True) if project.get('show_cover') else ''
+        opening=f'<div class="project-cover">{cover}</div>' if cover else ''
+        content=f'{opening}<div class="reading-intro"><p class="quote">{project["quote"]}</p><div>{paragraphs}</div></div><section class="gallery narrative-gallery" aria-label="{project["title"]}作品">{figures}</section>'
     related=project.get('related')
     if related:
         ending=arrow_link(url(related[0],base),related[1])
     else:
         ending=arrow_link(url('projects/',base),'继续浏览艺术项目')
     body=f'<main id="main" class="wrap">{breadcrumb(base,"projects","艺术项目")}{head}{byline}{content}<div class="project-end"><p>停下来，再看一眼。</p>{ending}</div></main>{viewer()}'
-    return page(f'{project["title"]} — monoloco',project['intro'],body,base,'projects',True)
+    social_image='assets/images/editorial/'+MEDIA[project['cover']]['fallback'] if project.get('show_cover') else 'assets/images/four-doors/doors-01.jpg'
+    return page(f'{project["title"]} — monoloco',project['intro'],body,base,'projects',True,social_image=social_image)
 
 def workshop_detail(w):
     base='../../'

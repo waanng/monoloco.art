@@ -1,6 +1,8 @@
 """Edited website copy, kept separate from the source magazine layout."""
 from family_content import FAMILY_SELECTION
+from italy_content import ZH_PROJECT
 PROJECTS = [
+ ZH_PROJECT,
  {'slug':'four-doors','title':'四门集','subtitle':'门之四重奏','author':'monoloco 项目档案','kind':'摄影 / Photography','cover':'doors',
   'intro':'门，连接着建筑的内部与外部。在不同的地方，四张门头被放在一起：形式各异，又有相通的风格与主题。以一组影像，记住一个地方。'},
  {'slug':'qianmo','title':'阡陌集','subtitle':'在纸上交汇的时间与空间','author':'王安','kind':'现场绘画 / 地图 / 邮票与邮戳','cover':'qianmo-10',

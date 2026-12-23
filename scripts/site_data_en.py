@@ -1,5 +1,6 @@
 """Edited English copy. Slugs, media IDs and artwork stay shared with Chinese."""
 from copy import deepcopy
+from italy_content import EN_PROJECT, ALT_EN
 from family_content import FAMILY_SELECTION, WORKSHOP_PHOTOS, FAMILY_ALT
 
 PROJECT_COPY = {'four-doors': {'title': 'Four Doors',
@@ -269,6 +270,8 @@ MEMBER_COPY = {'lz': {'name': 'LZ',
                    'Sketches, photographs and handmade notebooks become a record of everyday life and family '
                    'travels. Some drawings go on to become objects people can use.'}}
 
+PROJECT_COPY['tuscany-sicily'] = EN_PROJECT
+
 PROJECT_COPY['journey-notes']['captions'] = [en for key,file,zh,en in FAMILY_SELECTION]
 
 DOOR_TITLES = ['Oxford Street, Boston','Stanford University','289 Art Park, Guangzhou','Rice University','University of Washington','University of Utah','Freedom Trail, Boston','University of Pennsylvania','SMU','Baylor University','Zhijiang campus, Zhejiang University','Xiangshan campus, China Academy of Art']
@@ -318,3 +321,5 @@ for i in range(1,20):
 # Supplied colour originals replace magazine reproductions.
 ALT.update({key:en for key,(file,zh,en) in WORKSHOP_PHOTOS.items()})
 ALT.update({key:en for key,(zh,en) in FAMILY_ALT.items()})
+
+ALT.update(ALT_EN)

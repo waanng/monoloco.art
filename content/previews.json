@@ -1763,5 +1763,1115 @@
       }
     ],
     "fallback": "doors-12-preview.jpg"
+  },
+  "editorial/italy-cover-zh": {
+    "sources": [
+      {
+        "file": "italy-cover-zh-preview-360.webp",
+        "width": 360,
+        "height": 360
+      },
+      {
+        "file": "italy-cover-zh-preview-720.webp",
+        "width": 720,
+        "height": 720
+      }
+    ],
+    "fallback": "italy-cover-zh-preview.jpg"
+  },
+  "editorial/italy-cover-en": {
+    "sources": [
+      {
+        "file": "italy-cover-en-preview-360.webp",
+        "width": 360,
+        "height": 360
+      },
+      {
+        "file": "italy-cover-en-preview-720.webp",
+        "width": 720,
+        "height": 720
+      }
+    ],
+    "fallback": "italy-cover-en-preview.jpg"
+  },
+  "editorial/italy-3066": {
+    "sources": [
+      {
+        "file": "italy-3066-preview-360.webp",
+        "width": 240,
+        "height": 360
+      },
+      {
+        "file": "italy-3066-preview-720.webp",
+        "width": 480,
+        "height": 720
+      }
+    ],
+    "fallback": "italy-3066-preview.jpg"
+  },
+  "editorial/italy-3067": {
+    "sources": [
+      {
+        "file": "italy-3067-preview-360.webp",
+        "width": 270,
+        "height": 360
+      },
+      {
+        "file": "italy-3067-preview-720.webp",
+        "width": 540,
+        "height": 720
+      }
+    ],
+    "fallback": "italy-3067-preview.jpg"
+  },
+  "editorial/italy-3068": {
+    "sources": [
+      {
+        "file": "italy-3068-preview-360.webp",
+        "width": 360,
+        "height": 270
+      },
+      {
+        "file": "italy-3068-preview-720.webp",
+        "width": 720,
+        "height": 540
+      }
+    ],
+    "fallback": "italy-3068-preview.jpg"
+  },
+  "editorial/italy-3072": {
+    "sources": [
+      {
+        "file": "italy-3072-preview-360.webp",
+        "width": 270,
+        "height": 360
+      },
+      {
+        "file": "italy-3072-preview-720.webp",
+        "width": 540,
+        "height": 720
+      }
+    ],
+    "fallback": "italy-3072-preview.jpg"
+  },
+  "editorial/italy-3073": {
+    "sources": [
+      {
+        "file": "italy-3073-preview-360.webp",
+        "width": 270,
+        "height": 360
+      },
+      {
+        "file": "italy-3073-preview-720.webp",
+        "width": 540,
+        "height": 720
+      }
+    ],
+    "fallback": "italy-3073-preview.jpg"
+  },
+  "editorial/italy-3074": {
+    "sources": [
+      {
+        "file": "italy-3074-preview-360.webp",
+        "width": 270,
+        "height": 360
+      },
+      {
+        "file": "italy-3074-preview-720.webp",
+        "width": 540,
+        "height": 720
+      }
+    ],
+    "fallback": "italy-3074-preview.jpg"
+  },
+  "editorial/italy-3075": {
+    "sources": [
+      {
+        "file": "italy-3075-preview-360.webp",
+        "width": 270,
+        "height": 360
+      },
+      {
+        "file": "italy-3075-preview-720.webp",
+        "width": 540,
+        "height": 720
+      }
+    ],
+    "fallback": "italy-3075-preview.jpg"
+  },
+  "editorial/italy-3076": {
+    "sources": [
+      {
+        "file": "italy-3076-preview-360.webp",
+        "width": 270,
+        "height": 360
+      },
+      {
+        "file": "italy-3076-preview-720.webp",
+        "width": 540,
+        "height": 720
+      }
+    ],
+    "fallback": "italy-3076-preview.jpg"
+  },
+  "editorial/italy-3077": {
+    "sources": [
+      {
+        "file": "italy-3077-preview-360.webp",
+        "width": 270,
+        "height": 360
+      },
+      {
+        "file": "italy-3077-preview-720.webp",
+        "width": 540,
+        "height": 720
+      }
+    ],
+    "fallback": "italy-3077-preview.jpg"
+  },
+  "editorial/italy-3078": {
+    "sources": [
+      {
+        "file": "italy-3078-preview-360.webp",
+        "width": 270,
+        "height": 360
+      },
+      {
+        "file": "italy-3078-preview-720.webp",
+        "width": 540,
+        "height": 720
+      }
+    ],
+    "fallback": "italy-3078-preview.jpg"
+  },
+  "editorial/italy-3079": {
+    "sources": [
+      {
+        "file": "italy-3079-preview-360.webp",
+        "width": 270,
+        "height": 360
+      },
+      {
+        "file": "italy-3079-preview-720.webp",
+        "width": 540,
+        "height": 720
+      }
+    ],
+    "fallback": "italy-3079-preview.jpg"
+  },
+  "editorial/italy-3080": {
+    "sources": [
+      {
+        "file": "italy-3080-preview-360.webp",
+        "width": 270,
+        "height": 360
+      },
+      {
+        "file": "italy-3080-preview-720.webp",
+        "width": 540,
+        "height": 720
+      }
+    ],
+    "fallback": "italy-3080-preview.jpg"
+  },
+  "editorial/italy-3082": {
+    "sources": [
+      {
+        "file": "italy-3082-preview-360.webp",
+        "width": 270,
+        "height": 360
+      },
+      {
+        "file": "italy-3082-preview-720.webp",
+        "width": 540,
+        "height": 720
+      }
+    ],
+    "fallback": "italy-3082-preview.jpg"
+  },
+  "editorial/italy-3083": {
+    "sources": [
+      {
+        "file": "italy-3083-preview-360.webp",
+        "width": 270,
+        "height": 360
+      },
+      {
+        "file": "italy-3083-preview-720.webp",
+        "width": 540,
+        "height": 720
+      }
+    ],
+    "fallback": "italy-3083-preview.jpg"
+  },
+  "editorial/italy-3085": {
+    "sources": [
+      {
+        "file": "italy-3085-preview-360.webp",
+        "width": 270,
+        "height": 360
+      },
+      {
+        "file": "italy-3085-preview-720.webp",
+        "width": 540,
+        "height": 720
+      }
+    ],
+    "fallback": "italy-3085-preview.jpg"
+  },
+  "editorial/italy-3086": {
+    "sources": [
+      {
+        "file": "italy-3086-preview-360.webp",
+        "width": 270,
+        "height": 360
+      },
+      {
+        "file": "italy-3086-preview-720.webp",
+        "width": 540,
+        "height": 720
+      }
+    ],
+    "fallback": "italy-3086-preview.jpg"
+  },
+  "editorial/italy-3087": {
+    "sources": [
+      {
+        "file": "italy-3087-preview-360.webp",
+        "width": 270,
+        "height": 360
+      },
+      {
+        "file": "italy-3087-preview-720.webp",
+        "width": 540,
+        "height": 720
+      }
+    ],
+    "fallback": "italy-3087-preview.jpg"
+  },
+  "editorial/italy-3088": {
+    "sources": [
+      {
+        "file": "italy-3088-preview-360.webp",
+        "width": 270,
+        "height": 360
+      },
+      {
+        "file": "italy-3088-preview-720.webp",
+        "width": 540,
+        "height": 720
+      }
+    ],
+    "fallback": "italy-3088-preview.jpg"
+  },
+  "editorial/italy-3089": {
+    "sources": [
+      {
+        "file": "italy-3089-preview-360.webp",
+        "width": 270,
+        "height": 360
+      },
+      {
+        "file": "italy-3089-preview-720.webp",
+        "width": 540,
+        "height": 720
+      }
+    ],
+    "fallback": "italy-3089-preview.jpg"
+  },
+  "editorial/italy-3090": {
+    "sources": [
+      {
+        "file": "italy-3090-preview-360.webp",
+        "width": 360,
+        "height": 270
+      },
+      {
+        "file": "italy-3090-preview-720.webp",
+        "width": 720,
+        "height": 540
+      }
+    ],
+    "fallback": "italy-3090-preview.jpg"
+  },
+  "editorial/italy-3091": {
+    "sources": [
+      {
+        "file": "italy-3091-preview-360.webp",
+        "width": 270,
+        "height": 360
+      },
+      {
+        "file": "italy-3091-preview-720.webp",
+        "width": 540,
+        "height": 720
+      }
+    ],
+    "fallback": "italy-3091-preview.jpg"
+  },
+  "editorial/italy-3092": {
+    "sources": [
+      {
+        "file": "italy-3092-preview-360.webp",
+        "width": 270,
+        "height": 360
+      },
+      {
+        "file": "italy-3092-preview-720.webp",
+        "width": 540,
+        "height": 720
+      }
+    ],
+    "fallback": "italy-3092-preview.jpg"
+  },
+  "editorial/italy-3093": {
+    "sources": [
+      {
+        "file": "italy-3093-preview-360.webp",
+        "width": 270,
+        "height": 360
+      },
+      {
+        "file": "italy-3093-preview-720.webp",
+        "width": 540,
+        "height": 720
+      }
+    ],
+    "fallback": "italy-3093-preview.jpg"
+  },
+  "editorial/italy-3094": {
+    "sources": [
+      {
+        "file": "italy-3094-preview-360.webp",
+        "width": 270,
+        "height": 360
+      },
+      {
+        "file": "italy-3094-preview-720.webp",
+        "width": 540,
+        "height": 720
+      }
+    ],
+    "fallback": "italy-3094-preview.jpg"
+  },
+  "editorial/italy-3095": {
+    "sources": [
+      {
+        "file": "italy-3095-preview-360.webp",
+        "width": 270,
+        "height": 360
+      },
+      {
+        "file": "italy-3095-preview-720.webp",
+        "width": 540,
+        "height": 720
+      }
+    ],
+    "fallback": "italy-3095-preview.jpg"
+  },
+  "editorial/italy-3096": {
+    "sources": [
+      {
+        "file": "italy-3096-preview-360.webp",
+        "width": 270,
+        "height": 360
+      },
+      {
+        "file": "italy-3096-preview-720.webp",
+        "width": 540,
+        "height": 720
+      }
+    ],
+    "fallback": "italy-3096-preview.jpg"
+  },
+  "editorial/italy-3097": {
+    "sources": [
+      {
+        "file": "italy-3097-preview-360.webp",
+        "width": 270,
+        "height": 360
+      },
+      {
+        "file": "italy-3097-preview-720.webp",
+        "width": 540,
+        "height": 720
+      }
+    ],
+    "fallback": "italy-3097-preview.jpg"
+  },
+  "editorial/italy-3098": {
+    "sources": [
+      {
+        "file": "italy-3098-preview-360.webp",
+        "width": 270,
+        "height": 360
+      },
+      {
+        "file": "italy-3098-preview-720.webp",
+        "width": 540,
+        "height": 720
+      }
+    ],
+    "fallback": "italy-3098-preview.jpg"
+  },
+  "editorial/italy-3099": {
+    "sources": [
+      {
+        "file": "italy-3099-preview-360.webp",
+        "width": 270,
+        "height": 360
+      },
+      {
+        "file": "italy-3099-preview-720.webp",
+        "width": 540,
+        "height": 720
+      }
+    ],
+    "fallback": "italy-3099-preview.jpg"
+  },
+  "editorial/italy-3100": {
+    "sources": [
+      {
+        "file": "italy-3100-preview-360.webp",
+        "width": 270,
+        "height": 360
+      },
+      {
+        "file": "italy-3100-preview-720.webp",
+        "width": 540,
+        "height": 720
+      }
+    ],
+    "fallback": "italy-3100-preview.jpg"
+  },
+  "editorial/italy-3101": {
+    "sources": [
+      {
+        "file": "italy-3101-preview-360.webp",
+        "width": 270,
+        "height": 360
+      },
+      {
+        "file": "italy-3101-preview-720.webp",
+        "width": 540,
+        "height": 720
+      }
+    ],
+    "fallback": "italy-3101-preview.jpg"
+  },
+  "editorial/italy-3102": {
+    "sources": [
+      {
+        "file": "italy-3102-preview-360.webp",
+        "width": 270,
+        "height": 360
+      },
+      {
+        "file": "italy-3102-preview-720.webp",
+        "width": 540,
+        "height": 720
+      }
+    ],
+    "fallback": "italy-3102-preview.jpg"
+  },
+  "editorial/italy-3103": {
+    "sources": [
+      {
+        "file": "italy-3103-preview-360.webp",
+        "width": 270,
+        "height": 360
+      },
+      {
+        "file": "italy-3103-preview-720.webp",
+        "width": 540,
+        "height": 720
+      }
+    ],
+    "fallback": "italy-3103-preview.jpg"
+  },
+  "editorial/italy-3104": {
+    "sources": [
+      {
+        "file": "italy-3104-preview-360.webp",
+        "width": 270,
+        "height": 360
+      },
+      {
+        "file": "italy-3104-preview-720.webp",
+        "width": 540,
+        "height": 720
+      }
+    ],
+    "fallback": "italy-3104-preview.jpg"
+  },
+  "editorial/italy-3105": {
+    "sources": [
+      {
+        "file": "italy-3105-preview-360.webp",
+        "width": 270,
+        "height": 360
+      },
+      {
+        "file": "italy-3105-preview-720.webp",
+        "width": 540,
+        "height": 720
+      }
+    ],
+    "fallback": "italy-3105-preview.jpg"
+  },
+  "editorial/italy-3106": {
+    "sources": [
+      {
+        "file": "italy-3106-preview-360.webp",
+        "width": 270,
+        "height": 360
+      },
+      {
+        "file": "italy-3106-preview-720.webp",
+        "width": 540,
+        "height": 720
+      }
+    ],
+    "fallback": "italy-3106-preview.jpg"
+  },
+  "editorial/italy-3110": {
+    "sources": [
+      {
+        "file": "italy-3110-preview-360.webp",
+        "width": 270,
+        "height": 360
+      },
+      {
+        "file": "italy-3110-preview-720.webp",
+        "width": 540,
+        "height": 720
+      }
+    ],
+    "fallback": "italy-3110-preview.jpg"
+  },
+  "editorial/italy-3111": {
+    "sources": [
+      {
+        "file": "italy-3111-preview-360.webp",
+        "width": 270,
+        "height": 360
+      },
+      {
+        "file": "italy-3111-preview-720.webp",
+        "width": 540,
+        "height": 720
+      }
+    ],
+    "fallback": "italy-3111-preview.jpg"
+  },
+  "editorial/italy-3113": {
+    "sources": [
+      {
+        "file": "italy-3113-preview-360.webp",
+        "width": 270,
+        "height": 360
+      },
+      {
+        "file": "italy-3113-preview-720.webp",
+        "width": 540,
+        "height": 720
+      }
+    ],
+    "fallback": "italy-3113-preview.jpg"
+  },
+  "editorial/italy-3114": {
+    "sources": [
+      {
+        "file": "italy-3114-preview-360.webp",
+        "width": 270,
+        "height": 360
+      },
+      {
+        "file": "italy-3114-preview-720.webp",
+        "width": 540,
+        "height": 720
+      }
+    ],
+    "fallback": "italy-3114-preview.jpg"
+  },
+  "editorial/italy-3115": {
+    "sources": [
+      {
+        "file": "italy-3115-preview-360.webp",
+        "width": 240,
+        "height": 360
+      },
+      {
+        "file": "italy-3115-preview-720.webp",
+        "width": 480,
+        "height": 720
+      }
+    ],
+    "fallback": "italy-3115-preview.jpg"
+  },
+  "editorial/italy-3116": {
+    "sources": [
+      {
+        "file": "italy-3116-preview-360.webp",
+        "width": 240,
+        "height": 360
+      },
+      {
+        "file": "italy-3116-preview-720.webp",
+        "width": 480,
+        "height": 720
+      }
+    ],
+    "fallback": "italy-3116-preview.jpg"
+  },
+  "editorial/italy-3117": {
+    "sources": [
+      {
+        "file": "italy-3117-preview-360.webp",
+        "width": 270,
+        "height": 360
+      },
+      {
+        "file": "italy-3117-preview-720.webp",
+        "width": 540,
+        "height": 720
+      }
+    ],
+    "fallback": "italy-3117-preview.jpg"
+  },
+  "editorial/italy-3118": {
+    "sources": [
+      {
+        "file": "italy-3118-preview-360.webp",
+        "width": 270,
+        "height": 360
+      },
+      {
+        "file": "italy-3118-preview-720.webp",
+        "width": 540,
+        "height": 720
+      }
+    ],
+    "fallback": "italy-3118-preview.jpg"
+  },
+  "editorial/italy-3119": {
+    "sources": [
+      {
+        "file": "italy-3119-preview-360.webp",
+        "width": 270,
+        "height": 360
+      },
+      {
+        "file": "italy-3119-preview-720.webp",
+        "width": 540,
+        "height": 720
+      }
+    ],
+    "fallback": "italy-3119-preview.jpg"
+  },
+  "editorial/italy-3120": {
+    "sources": [
+      {
+        "file": "italy-3120-preview-360.webp",
+        "width": 270,
+        "height": 360
+      },
+      {
+        "file": "italy-3120-preview-720.webp",
+        "width": 540,
+        "height": 720
+      }
+    ],
+    "fallback": "italy-3120-preview.jpg"
+  },
+  "editorial/italy-3121": {
+    "sources": [
+      {
+        "file": "italy-3121-preview-360.webp",
+        "width": 270,
+        "height": 360
+      },
+      {
+        "file": "italy-3121-preview-720.webp",
+        "width": 540,
+        "height": 720
+      }
+    ],
+    "fallback": "italy-3121-preview.jpg"
+  },
+  "editorial/italy-3122": {
+    "sources": [
+      {
+        "file": "italy-3122-preview-360.webp",
+        "width": 270,
+        "height": 360
+      },
+      {
+        "file": "italy-3122-preview-720.webp",
+        "width": 540,
+        "height": 720
+      }
+    ],
+    "fallback": "italy-3122-preview.jpg"
+  },
+  "editorial/italy-3123": {
+    "sources": [
+      {
+        "file": "italy-3123-preview-360.webp",
+        "width": 270,
+        "height": 360
+      },
+      {
+        "file": "italy-3123-preview-720.webp",
+        "width": 540,
+        "height": 720
+      }
+    ],
+    "fallback": "italy-3123-preview.jpg"
+  },
+  "editorial/italy-3124": {
+    "sources": [
+      {
+        "file": "italy-3124-preview-360.webp",
+        "width": 240,
+        "height": 360
+      },
+      {
+        "file": "italy-3124-preview-720.webp",
+        "width": 480,
+        "height": 720
+      }
+    ],
+    "fallback": "italy-3124-preview.jpg"
+  },
+  "editorial/italy-3125": {
+    "sources": [
+      {
+        "file": "italy-3125-preview-360.webp",
+        "width": 270,
+        "height": 360
+      },
+      {
+        "file": "italy-3125-preview-720.webp",
+        "width": 540,
+        "height": 720
+      }
+    ],
+    "fallback": "italy-3125-preview.jpg"
+  },
+  "editorial/italy-3126": {
+    "sources": [
+      {
+        "file": "italy-3126-preview-360.webp",
+        "width": 270,
+        "height": 360
+      },
+      {
+        "file": "italy-3126-preview-720.webp",
+        "width": 540,
+        "height": 720
+      }
+    ],
+    "fallback": "italy-3126-preview.jpg"
+  },
+  "editorial/italy-3127": {
+    "sources": [
+      {
+        "file": "italy-3127-preview-360.webp",
+        "width": 270,
+        "height": 360
+      },
+      {
+        "file": "italy-3127-preview-720.webp",
+        "width": 540,
+        "height": 720
+      }
+    ],
+    "fallback": "italy-3127-preview.jpg"
+  },
+  "editorial/italy-3128": {
+    "sources": [
+      {
+        "file": "italy-3128-preview-360.webp",
+        "width": 270,
+        "height": 360
+      },
+      {
+        "file": "italy-3128-preview-720.webp",
+        "width": 540,
+        "height": 720
+      }
+    ],
+    "fallback": "italy-3128-preview.jpg"
+  },
+  "editorial/italy-3129": {
+    "sources": [
+      {
+        "file": "italy-3129-preview-360.webp",
+        "width": 270,
+        "height": 360
+      },
+      {
+        "file": "italy-3129-preview-720.webp",
+        "width": 540,
+        "height": 720
+      }
+    ],
+    "fallback": "italy-3129-preview.jpg"
+  },
+  "editorial/italy-3130": {
+    "sources": [
+      {
+        "file": "italy-3130-preview-360.webp",
+        "width": 240,
+        "height": 360
+      },
+      {
+        "file": "italy-3130-preview-720.webp",
+        "width": 480,
+        "height": 720
+      }
+    ],
+    "fallback": "italy-3130-preview.jpg"
+  },
+  "editorial/italy-3131": {
+    "sources": [
+      {
+        "file": "italy-3131-preview-360.webp",
+        "width": 240,
+        "height": 360
+      },
+      {
+        "file": "italy-3131-preview-720.webp",
+        "width": 480,
+        "height": 720
+      }
+    ],
+    "fallback": "italy-3131-preview.jpg"
+  },
+  "editorial/italy-3132": {
+    "sources": [
+      {
+        "file": "italy-3132-preview-360.webp",
+        "width": 360,
+        "height": 203
+      },
+      {
+        "file": "italy-3132-preview-720.webp",
+        "width": 720,
+        "height": 405
+      }
+    ],
+    "fallback": "italy-3132-preview.jpg"
+  },
+  "editorial/italy-3133": {
+    "sources": [
+      {
+        "file": "italy-3133-preview-360.webp",
+        "width": 360,
+        "height": 203
+      },
+      {
+        "file": "italy-3133-preview-720.webp",
+        "width": 720,
+        "height": 405
+      }
+    ],
+    "fallback": "italy-3133-preview.jpg"
+  },
+  "editorial/italy-3134": {
+    "sources": [
+      {
+        "file": "italy-3134-preview-360.webp",
+        "width": 240,
+        "height": 360
+      },
+      {
+        "file": "italy-3134-preview-720.webp",
+        "width": 480,
+        "height": 720
+      }
+    ],
+    "fallback": "italy-3134-preview.jpg"
+  },
+  "editorial/italy-3135": {
+    "sources": [
+      {
+        "file": "italy-3135-preview-360.webp",
+        "width": 270,
+        "height": 360
+      },
+      {
+        "file": "italy-3135-preview-720.webp",
+        "width": 540,
+        "height": 720
+      }
+    ],
+    "fallback": "italy-3135-preview.jpg"
+  },
+  "editorial/italy-3136": {
+    "sources": [
+      {
+        "file": "italy-3136-preview-360.webp",
+        "width": 270,
+        "height": 360
+      },
+      {
+        "file": "italy-3136-preview-720.webp",
+        "width": 540,
+        "height": 720
+      }
+    ],
+    "fallback": "italy-3136-preview.jpg"
+  },
+  "editorial/italy-3137": {
+    "sources": [
+      {
+        "file": "italy-3137-preview-360.webp",
+        "width": 270,
+        "height": 360
+      },
+      {
+        "file": "italy-3137-preview-720.webp",
+        "width": 540,
+        "height": 720
+      }
+    ],
+    "fallback": "italy-3137-preview.jpg"
+  },
+  "editorial/italy-3138": {
+    "sources": [
+      {
+        "file": "italy-3138-preview-360.webp",
+        "width": 270,
+        "height": 360
+      },
+      {
+        "file": "italy-3138-preview-720.webp",
+        "width": 540,
+        "height": 720
+      }
+    ],
+    "fallback": "italy-3138-preview.jpg"
+  },
+  "editorial/italy-3139": {
+    "sources": [
+      {
+        "file": "italy-3139-preview-360.webp",
+        "width": 270,
+        "height": 360
+      },
+      {
+        "file": "italy-3139-preview-720.webp",
+        "width": 540,
+        "height": 720
+      }
+    ],
+    "fallback": "italy-3139-preview.jpg"
+  },
+  "editorial/italy-3140": {
+    "sources": [
+      {
+        "file": "italy-3140-preview-360.webp",
+        "width": 270,
+        "height": 360
+      },
+      {
+        "file": "italy-3140-preview-720.webp",
+        "width": 540,
+        "height": 720
+      }
+    ],
+    "fallback": "italy-3140-preview.jpg"
+  },
+  "editorial/italy-3141": {
+    "sources": [
+      {
+        "file": "italy-3141-preview-360.webp",
+        "width": 270,
+        "height": 360
+      },
+      {
+        "file": "italy-3141-preview-720.webp",
+        "width": 540,
+        "height": 720
+      }
+    ],
+    "fallback": "italy-3141-preview.jpg"
+  },
+  "editorial/italy-3142": {
+    "sources": [
+      {
+        "file": "italy-3142-preview-360.webp",
+        "width": 270,
+        "height": 360
+      },
+      {
+        "file": "italy-3142-preview-720.webp",
+        "width": 540,
+        "height": 720
+      }
+    ],
+    "fallback": "italy-3142-preview.jpg"
+  },
+  "editorial/italy-3143": {
+    "sources": [
+      {
+        "file": "italy-3143-preview-360.webp",
+        "width": 270,
+        "height": 360
+      },
+      {
+        "file": "italy-3143-preview-720.webp",
+        "width": 540,
+        "height": 720
+      }
+    ],
+    "fallback": "italy-3143-preview.jpg"
+  },
+  "editorial/italy-3144": {
+    "sources": [
+      {
+        "file": "italy-3144-preview-360.webp",
+        "width": 270,
+        "height": 360
+      },
+      {
+        "file": "italy-3144-preview-720.webp",
+        "width": 540,
+        "height": 720
+      }
+    ],
+    "fallback": "italy-3144-preview.jpg"
+  },
+  "editorial/italy-3145": {
+    "sources": [
+      {
+        "file": "italy-3145-preview-360.webp",
+        "width": 240,
+        "height": 360
+      },
+      {
+        "file": "italy-3145-preview-720.webp",
+        "width": 480,
+        "height": 720
+      }
+    ],
+    "fallback": "italy-3145-preview.jpg"
+  },
+  "editorial/italy-3151": {
+    "sources": [
+      {
+        "file": "italy-3151-preview-360.webp",
+        "width": 270,
+        "height": 360
+      },
+      {
+        "file": "italy-3151-preview-720.webp",
+        "width": 540,
+        "height": 720
+      }
+    ],
+    "fallback": "italy-3151-preview.jpg"
   }
 }

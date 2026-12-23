@@ -1468,5 +1468,893 @@
       "file": "IMG_20181004_212708_309.jpg"
     },
     "verification": "Selected by reviewing supplied originals. Colour and composition preserved; no date or location inferred from filenames."
+  },
+  "italy-cover-zh": {
+    "image": "italy-cover-zh.jpg",
+    "fallback": "italy-cover-zh.jpg",
+    "width": 2560,
+    "height": 2560,
+    "alt": "托斯卡纳与西西里中文题图：掠过的树影与原作标题。",
+    "source": "素材/托斯卡纳与西西里/中文题图.JPG",
+    "locator": {
+      "file": "中文题图.JPG"
+    },
+    "verification": "Project and authorship supplied by user; descriptions visually checked. Source filename order is not travel chronology. Original embedded lettering retained; no date inferred from metadata."
+  },
+  "italy-cover-en": {
+    "image": "italy-cover-en.jpg",
+    "fallback": "italy-cover-en.jpg",
+    "width": 2560,
+    "height": 2560,
+    "alt": "托斯卡纳与西西里英文题图：掠过的树影与原作英文标题。",
+    "source": "素材/托斯卡纳与西西里/英文题图.JPG",
+    "locator": {
+      "file": "英文题图.JPG"
+    },
+    "verification": "Project and authorship supplied by user; descriptions visually checked. Source filename order is not travel chronology. Original embedded lettering retained; no date inferred from metadata."
+  },
+  "italy-3066": {
+    "image": "italy-3066.jpg",
+    "fallback": "italy-3066.jpg",
+    "width": 1707,
+    "height": 2560,
+    "alt": "树影掠过的沿途画面，叠有 Toscana 字样。",
+    "source": "素材/托斯卡纳与西西里/IMG_3066.JPG",
+    "locator": {
+      "file": "IMG_3066.JPG"
+    },
+    "verification": "Project and authorship supplied by user; descriptions visually checked. Source filename order is not travel chronology. Original embedded lettering retained; no date inferred from metadata."
+  },
+  "italy-3067": {
+    "image": "italy-3067.jpg",
+    "fallback": "italy-3067.jpg",
+    "width": 1920,
+    "height": 2560,
+    "alt": "隔着车窗看沿途的丘陵与田地。",
+    "source": "素材/托斯卡纳与西西里/IMG_3067.HEIC",
+    "locator": {
+      "file": "IMG_3067.HEIC"
+    },
+    "verification": "Project and authorship supplied by user; descriptions visually checked. Source filename order is not travel chronology. Original embedded lettering retained; no date inferred from metadata."
+  },
+  "italy-3068": {
+    "image": "italy-3068.jpg",
+    "fallback": "italy-3068.jpg",
+    "width": 2560,
+    "height": 1920,
+    "alt": "道路伸向山坡，蓝天上散着白云。",
+    "source": "素材/托斯卡纳与西西里/IMG_3068.HEIC",
+    "locator": {
+      "file": "IMG_3068.HEIC"
+    },
+    "verification": "Project and authorship supplied by user; descriptions visually checked. Source filename order is not travel chronology. Original embedded lettering retained; no date inferred from metadata."
+  },
+  "italy-3072": {
+    "image": "italy-3072.jpg",
+    "fallback": "italy-3072.jpg",
+    "width": 1920,
+    "height": 2560,
+    "alt": "俯看街角的货车、行人与狗。",
+    "source": "素材/托斯卡纳与西西里/IMG_3072.HEIC",
+    "locator": {
+      "file": "IMG_3072.HEIC"
+    },
+    "verification": "Project and authorship supplied by user; descriptions visually checked. Source filename order is not travel chronology. Original embedded lettering retained; no date inferred from metadata."
+  },
+  "italy-3073": {
+    "image": "italy-3073.jpg",
+    "fallback": "italy-3073.jpg",
+    "width": 1920,
+    "height": 2560,
+    "alt": "一个人抱着大束白花走上石阶。",
+    "source": "素材/托斯卡纳与西西里/IMG_3073.HEIC",
+    "locator": {
+      "file": "IMG_3073.HEIC"
+    },
+    "verification": "Project and authorship supplied by user; descriptions visually checked. Source filename order is not travel chronology. Original embedded lettering retained; no date inferred from metadata."
+  },
+  "italy-3074": {
+    "image": "italy-3074.jpg",
+    "fallback": "italy-3074.jpg",
+    "width": 1920,
+    "height": 2560,
+    "alt": "咖啡馆里，吧台后忙碌的人。",
+    "source": "素材/托斯卡纳与西西里/IMG_3074.HEIC",
+    "locator": {
+      "file": "IMG_3074.HEIC"
+    },
+    "verification": "Project and authorship supplied by user; descriptions visually checked. Source filename order is not travel chronology. Original embedded lettering retained; no date inferred from metadata."
+  },
+  "italy-3075": {
+    "image": "italy-3075.jpg",
+    "fallback": "italy-3075.jpg",
+    "width": 1920,
+    "height": 2560,
+    "alt": "木窗与暖色灯光围起的咖啡馆。",
+    "source": "素材/托斯卡纳与西西里/IMG_3075.HEIC",
+    "locator": {
+      "file": "IMG_3075.HEIC"
+    },
+    "verification": "Project and authorship supplied by user; descriptions visually checked. Source filename order is not travel chronology. Original embedded lettering retained; no date inferred from metadata."
+  },
+  "italy-3076": {
+    "image": "italy-3076.jpg",
+    "fallback": "italy-3076.jpg",
+    "width": 1920,
+    "height": 2560,
+    "alt": "街边桌上的咖啡与经过的人。",
+    "source": "素材/托斯卡纳与西西里/IMG_3076.HEIC",
+    "locator": {
+      "file": "IMG_3076.HEIC"
+    },
+    "verification": "Project and authorship supplied by user; descriptions visually checked. Source filename order is not travel chronology. Original embedded lettering retained; no date inferred from metadata."
+  },
+  "italy-3077": {
+    "image": "italy-3077.jpg",
+    "fallback": "italy-3077.jpg",
+    "width": 1920,
+    "height": 2560,
+    "alt": "街边摊位前，一位老人停在路上。",
+    "source": "素材/托斯卡纳与西西里/IMG_3077.HEIC",
+    "locator": {
+      "file": "IMG_3077.HEIC"
+    },
+    "verification": "Project and authorship supplied by user; descriptions visually checked. Source filename order is not travel chronology. Original embedded lettering retained; no date inferred from metadata."
+  },
+  "italy-3078": {
+    "image": "italy-3078.jpg",
+    "fallback": "italy-3078.jpg",
+    "width": 1920,
+    "height": 2560,
+    "alt": "街头墙面上一排彩色人物壁画。",
+    "source": "素材/托斯卡纳与西西里/IMG_3078.HEIC",
+    "locator": {
+      "file": "IMG_3078.HEIC"
+    },
+    "verification": "Project and authorship supplied by user; descriptions visually checked. Source filename order is not travel chronology. Original embedded lettering retained; no date inferred from metadata."
+  },
+  "italy-3079": {
+    "image": "italy-3079.jpg",
+    "fallback": "italy-3079.jpg",
+    "width": 1921,
+    "height": 2560,
+    "alt": "散放在地面的旧照片与纸张。",
+    "source": "素材/托斯卡纳与西西里/IMG_3079.HEIC",
+    "locator": {
+      "file": "IMG_3079.HEIC"
+    },
+    "verification": "Project and authorship supplied by user; descriptions visually checked. Source filename order is not travel chronology. Original embedded lettering retained; no date inferred from metadata."
+  },
+  "italy-3080": {
+    "image": "italy-3080.jpg",
+    "fallback": "italy-3080.jpg",
+    "width": 1920,
+    "height": 2560,
+    "alt": "停放的摩托车旁，一群人站在一起。",
+    "source": "素材/托斯卡纳与西西里/IMG_3080.HEIC",
+    "locator": {
+      "file": "IMG_3080.HEIC"
+    },
+    "verification": "Project and authorship supplied by user; descriptions visually checked. Source filename order is not travel chronology. Original embedded lettering retained; no date inferred from metadata."
+  },
+  "italy-3082": {
+    "image": "italy-3082.jpg",
+    "fallback": "italy-3082.jpg",
+    "width": 1919,
+    "height": 2560,
+    "alt": "门廊与街道，画面叠有 ROME 字样。",
+    "source": "素材/托斯卡纳与西西里/IMG_3082.JPG",
+    "locator": {
+      "file": "IMG_3082.JPG"
+    },
+    "verification": "Project and authorship supplied by user; descriptions visually checked. Source filename order is not travel chronology. Original embedded lettering retained; no date inferred from metadata."
+  },
+  "italy-3083": {
+    "image": "italy-3083.jpg",
+    "fallback": "italy-3083.jpg",
+    "width": 1921,
+    "height": 2560,
+    "alt": "两个人在街边门口一起看纸上的内容。",
+    "source": "素材/托斯卡纳与西西里/IMG_3083.HEIC",
+    "locator": {
+      "file": "IMG_3083.HEIC"
+    },
+    "verification": "Project and authorship supplied by user; descriptions visually checked. Source filename order is not travel chronology. Original embedded lettering retained; no date inferred from metadata."
+  },
+  "italy-3085": {
+    "image": "italy-3085.jpg",
+    "fallback": "italy-3085.jpg",
+    "width": 1921,
+    "height": 2560,
+    "alt": "摊位上的红色果实与摊主。",
+    "source": "素材/托斯卡纳与西西里/IMG_3085.HEIC",
+    "locator": {
+      "file": "IMG_3085.HEIC"
+    },
+    "verification": "Project and authorship supplied by user; descriptions visually checked. Source filename order is not travel chronology. Original embedded lettering retained; no date inferred from metadata."
+  },
+  "italy-3086": {
+    "image": "italy-3086.jpg",
+    "fallback": "italy-3086.jpg",
+    "width": 1920,
+    "height": 2560,
+    "alt": "从下方仰看雕像与停在上面的鸟。",
+    "source": "素材/托斯卡纳与西西里/IMG_3086.HEIC",
+    "locator": {
+      "file": "IMG_3086.HEIC"
+    },
+    "verification": "Project and authorship supplied by user; descriptions visually checked. Source filename order is not travel chronology. Original embedded lettering retained; no date inferred from metadata."
+  },
+  "italy-3087": {
+    "image": "italy-3087.jpg",
+    "fallback": "italy-3087.jpg",
+    "width": 1920,
+    "height": 2560,
+    "alt": "一双手正在为披萨铺上配料。",
+    "source": "素材/托斯卡纳与西西里/IMG_3087.HEIC",
+    "locator": {
+      "file": "IMG_3087.HEIC"
+    },
+    "verification": "Project and authorship supplied by user; descriptions visually checked. Source filename order is not travel chronology. Original embedded lettering retained; no date inferred from metadata."
+  },
+  "italy-3088": {
+    "image": "italy-3088.jpg",
+    "fallback": "italy-3088.jpg",
+    "width": 1920,
+    "height": 2560,
+    "alt": "人群里，一个孩子拿着冰淇淋。",
+    "source": "素材/托斯卡纳与西西里/IMG_3088.HEIC",
+    "locator": {
+      "file": "IMG_3088.HEIC"
+    },
+    "verification": "Project and authorship supplied by user; descriptions visually checked. Source filename order is not travel chronology. Original embedded lettering retained; no date inferred from metadata."
+  },
+  "italy-3089": {
+    "image": "italy-3089.jpg",
+    "fallback": "italy-3089.jpg",
+    "width": 1921,
+    "height": 2560,
+    "alt": "海边停着汽车，远处是山。",
+    "source": "素材/托斯卡纳与西西里/IMG_3089.HEIC",
+    "locator": {
+      "file": "IMG_3089.HEIC"
+    },
+    "verification": "Project and authorship supplied by user; descriptions visually checked. Source filename order is not travel chronology. Original embedded lettering retained; no date inferred from metadata."
+  },
+  "italy-3090": {
+    "image": "italy-3090.jpg",
+    "fallback": "italy-3090.jpg",
+    "width": 2560,
+    "height": 1920,
+    "alt": "石板路与金属架旁的几只猫。",
+    "source": "素材/托斯卡纳与西西里/IMG_3090.HEIC",
+    "locator": {
+      "file": "IMG_3090.HEIC"
+    },
+    "verification": "Project and authorship supplied by user; descriptions visually checked. Source filename order is not travel chronology. Original embedded lettering retained; no date inferred from metadata."
+  },
+  "italy-3091": {
+    "image": "italy-3091.jpg",
+    "fallback": "italy-3091.jpg",
+    "width": 1920,
+    "height": 2560,
+    "alt": "从楼宇之间仰望一小片蓝天。",
+    "source": "素材/托斯卡纳与西西里/IMG_3091.HEIC",
+    "locator": {
+      "file": "IMG_3091.HEIC"
+    },
+    "verification": "Project and authorship supplied by user; descriptions visually checked. Source filename order is not travel chronology. Original embedded lettering retained; no date inferred from metadata."
+  },
+  "italy-3092": {
+    "image": "italy-3092.jpg",
+    "fallback": "italy-3092.jpg",
+    "width": 1920,
+    "height": 2560,
+    "alt": "车窗外，田地与山坡横向展开。",
+    "source": "素材/托斯卡纳与西西里/IMG_3092.HEIC",
+    "locator": {
+      "file": "IMG_3092.HEIC"
+    },
+    "verification": "Project and authorship supplied by user; descriptions visually checked. Source filename order is not travel chronology. Original embedded lettering retained; no date inferred from metadata."
+  },
+  "italy-3093": {
+    "image": "italy-3093.jpg",
+    "fallback": "italy-3093.jpg",
+    "width": 1920,
+    "height": 2560,
+    "alt": "田野边的一块转向路牌。",
+    "source": "素材/托斯卡纳与西西里/IMG_3093.HEIC",
+    "locator": {
+      "file": "IMG_3093.HEIC"
+    },
+    "verification": "Project and authorship supplied by user; descriptions visually checked. Source filename order is not travel chronology. Original embedded lettering retained; no date inferred from metadata."
+  },
+  "italy-3094": {
+    "image": "italy-3094.jpg",
+    "fallback": "italy-3094.jpg",
+    "width": 1920,
+    "height": 2560,
+    "alt": "车窗外掠过的树枝与远处建筑。",
+    "source": "素材/托斯卡纳与西西里/IMG_3094.HEIC",
+    "locator": {
+      "file": "IMG_3094.HEIC"
+    },
+    "verification": "Project and authorship supplied by user; descriptions visually checked. Source filename order is not travel chronology. Original embedded lettering retained; no date inferred from metadata."
+  },
+  "italy-3095": {
+    "image": "italy-3095.jpg",
+    "fallback": "italy-3095.jpg",
+    "width": 1920,
+    "height": 2560,
+    "alt": "老房子、停靠的汽车与街道尽头的海。",
+    "source": "素材/托斯卡纳与西西里/IMG_3095.HEIC",
+    "locator": {
+      "file": "IMG_3095.HEIC"
+    },
+    "verification": "Project and authorship supplied by user; descriptions visually checked. Source filename order is not travel chronology. Original embedded lettering retained; no date inferred from metadata."
+  },
+  "italy-3096": {
+    "image": "italy-3096.jpg",
+    "fallback": "italy-3096.jpg",
+    "width": 1920,
+    "height": 2560,
+    "alt": "弯道通向远处的绿色丘陵。",
+    "source": "素材/托斯卡纳与西西里/IMG_3096.HEIC",
+    "locator": {
+      "file": "IMG_3096.HEIC"
+    },
+    "verification": "Project and authorship supplied by user; descriptions visually checked. Source filename order is not travel chronology. Original embedded lettering retained; no date inferred from metadata."
+  },
+  "italy-3097": {
+    "image": "italy-3097.jpg",
+    "fallback": "italy-3097.jpg",
+    "width": 1920,
+    "height": 2560,
+    "alt": "石柱遗迹在天空与云层前排开。",
+    "source": "素材/托斯卡纳与西西里/IMG_3097.HEIC",
+    "locator": {
+      "file": "IMG_3097.HEIC"
+    },
+    "verification": "Project and authorship supplied by user; descriptions visually checked. Source filename order is not travel chronology. Original embedded lettering retained; no date inferred from metadata."
+  },
+  "italy-3098": {
+    "image": "italy-3098.jpg",
+    "fallback": "italy-3098.jpg",
+    "width": 1920,
+    "height": 2560,
+    "alt": "从高处望向田野、道路与远方的海。",
+    "source": "素材/托斯卡纳与西西里/IMG_3098.HEIC",
+    "locator": {
+      "file": "IMG_3098.HEIC"
+    },
+    "verification": "Project and authorship supplied by user; descriptions visually checked. Source filename order is not travel chronology. Original embedded lettering retained; no date inferred from metadata."
+  },
+  "italy-3099": {
+    "image": "italy-3099.jpg",
+    "fallback": "italy-3099.jpg",
+    "width": 1921,
+    "height": 2560,
+    "alt": "街上行人与黑狗从路口经过。",
+    "source": "素材/托斯卡纳与西西里/IMG_3099.HEIC",
+    "locator": {
+      "file": "IMG_3099.HEIC"
+    },
+    "verification": "Project and authorship supplied by user; descriptions visually checked. Source filename order is not travel chronology. Original embedded lettering retained; no date inferred from metadata."
+  },
+  "italy-3100": {
+    "image": "italy-3100.jpg",
+    "fallback": "italy-3100.jpg",
+    "width": 1920,
+    "height": 2560,
+    "alt": "金色背景上的马赛克人物。",
+    "source": "素材/托斯卡纳与西西里/IMG_3100.HEIC",
+    "locator": {
+      "file": "IMG_3100.HEIC"
+    },
+    "verification": "Project and authorship supplied by user; descriptions visually checked. Source filename order is not travel chronology. Original embedded lettering retained; no date inferred from metadata."
+  },
+  "italy-3101": {
+    "image": "italy-3101.jpg",
+    "fallback": "italy-3101.jpg",
+    "width": 1920,
+    "height": 2560,
+    "alt": "装饰繁复的教堂拱顶与内部空间。",
+    "source": "素材/托斯卡纳与西西里/IMG_3101.HEIC",
+    "locator": {
+      "file": "IMG_3101.HEIC"
+    },
+    "verification": "Project and authorship supplied by user; descriptions visually checked. Source filename order is not travel chronology. Original embedded lettering retained; no date inferred from metadata."
+  },
+  "italy-3102": {
+    "image": "italy-3102.jpg",
+    "fallback": "italy-3102.jpg",
+    "width": 1921,
+    "height": 2560,
+    "alt": "从店内向外看站在门边的人。",
+    "source": "素材/托斯卡纳与西西里/IMG_3102.HEIC",
+    "locator": {
+      "file": "IMG_3102.HEIC"
+    },
+    "verification": "Project and authorship supplied by user; descriptions visually checked. Source filename order is not travel chronology. Original embedded lettering retained; no date inferred from metadata."
+  },
+  "italy-3103": {
+    "image": "italy-3103.jpg",
+    "fallback": "italy-3103.jpg",
+    "width": 1921,
+    "height": 2560,
+    "alt": "室内陈列的旧物、书刊与摆设。",
+    "source": "素材/托斯卡纳与西西里/IMG_3103.HEIC",
+    "locator": {
+      "file": "IMG_3103.HEIC"
+    },
+    "verification": "Project and authorship supplied by user; descriptions visually checked. Source filename order is not travel chronology. Original embedded lettering retained; no date inferred from metadata."
+  },
+  "italy-3104": {
+    "image": "italy-3104.jpg",
+    "fallback": "italy-3104.jpg",
+    "width": 1921,
+    "height": 2560,
+    "alt": "骑车人经过一扇高大的木门。",
+    "source": "素材/托斯卡纳与西西里/IMG_3104.HEIC",
+    "locator": {
+      "file": "IMG_3104.HEIC"
+    },
+    "verification": "Project and authorship supplied by user; descriptions visually checked. Source filename order is not travel chronology. Original embedded lettering retained; no date inferred from metadata."
+  },
+  "italy-3105": {
+    "image": "italy-3105.jpg",
+    "fallback": "italy-3105.jpg",
+    "width": 1921,
+    "height": 2560,
+    "alt": "港口里停泊的帆船与桅杆。",
+    "source": "素材/托斯卡纳与西西里/IMG_3105.HEIC",
+    "locator": {
+      "file": "IMG_3105.HEIC"
+    },
+    "verification": "Project and authorship supplied by user; descriptions visually checked. Source filename order is not travel chronology. Original embedded lettering retained; no date inferred from metadata."
+  },
+  "italy-3106": {
+    "image": "italy-3106.jpg",
+    "fallback": "italy-3106.jpg",
+    "width": 1920,
+    "height": 2560,
+    "alt": "教堂石墙与门口经过的汽车。",
+    "source": "素材/托斯卡纳与西西里/IMG_3106.HEIC",
+    "locator": {
+      "file": "IMG_3106.HEIC"
+    },
+    "verification": "Project and authorship supplied by user; descriptions visually checked. Source filename order is not travel chronology. Original embedded lettering retained; no date inferred from metadata."
+  },
+  "italy-3110": {
+    "image": "italy-3110.jpg",
+    "fallback": "italy-3110.jpg",
+    "width": 1921,
+    "height": 2560,
+    "alt": "从低处看狭窄街巷中的人。",
+    "source": "素材/托斯卡纳与西西里/IMG_3110.HEIC",
+    "locator": {
+      "file": "IMG_3110.HEIC"
+    },
+    "verification": "Project and authorship supplied by user; descriptions visually checked. Source filename order is not travel chronology. Original embedded lettering retained; no date inferred from metadata."
+  },
+  "italy-3111": {
+    "image": "italy-3111.jpg",
+    "fallback": "italy-3111.jpg",
+    "width": 1920,
+    "height": 2560,
+    "alt": "近看雕塑的手与身体。",
+    "source": "素材/托斯卡纳与西西里/IMG_3111.HEIC",
+    "locator": {
+      "file": "IMG_3111.HEIC"
+    },
+    "verification": "Project and authorship supplied by user; descriptions visually checked. Source filename order is not travel chronology. Original embedded lettering retained; no date inferred from metadata."
+  },
+  "italy-3113": {
+    "image": "italy-3113.jpg",
+    "fallback": "italy-3113.jpg",
+    "width": 1921,
+    "height": 2560,
+    "alt": "街道上骑自行车的老人。",
+    "source": "素材/托斯卡纳与西西里/IMG_3113.HEIC",
+    "locator": {
+      "file": "IMG_3113.HEIC"
+    },
+    "verification": "Project and authorship supplied by user; descriptions visually checked. Source filename order is not travel chronology. Original embedded lettering retained; no date inferred from metadata."
+  },
+  "italy-3114": {
+    "image": "italy-3114.jpg",
+    "fallback": "italy-3114.jpg",
+    "width": 1920,
+    "height": 2560,
+    "alt": "一位画者正在纸板上作画。",
+    "source": "素材/托斯卡纳与西西里/IMG_3114.HEIC",
+    "locator": {
+      "file": "IMG_3114.HEIC"
+    },
+    "verification": "Project and authorship supplied by user; descriptions visually checked. Source filename order is not travel chronology. Original embedded lettering retained; no date inferred from metadata."
+  },
+  "italy-3115": {
+    "image": "italy-3115.jpg",
+    "fallback": "italy-3115.jpg",
+    "width": 1707,
+    "height": 2560,
+    "alt": "广场上停留的人与周围建筑。",
+    "source": "素材/托斯卡纳与西西里/IMG_3115.JPG",
+    "locator": {
+      "file": "IMG_3115.JPG"
+    },
+    "verification": "Project and authorship supplied by user; descriptions visually checked. Source filename order is not travel chronology. Original embedded lettering retained; no date inferred from metadata."
+  },
+  "italy-3116": {
+    "image": "italy-3116.jpg",
+    "fallback": "italy-3116.jpg",
+    "width": 1707,
+    "height": 2560,
+    "alt": "戴帽子的人坐在石墙与喷泉旁。",
+    "source": "素材/托斯卡纳与西西里/IMG_3116.JPG",
+    "locator": {
+      "file": "IMG_3116.JPG"
+    },
+    "verification": "Project and authorship supplied by user; descriptions visually checked. Source filename order is not travel chronology. Original embedded lettering retained; no date inferred from metadata."
+  },
+  "italy-3117": {
+    "image": "italy-3117.jpg",
+    "fallback": "italy-3117.jpg",
+    "width": 1921,
+    "height": 2560,
+    "alt": "街边咖啡座上的人，桌旁卧着一只狗。",
+    "source": "素材/托斯卡纳与西西里/IMG_3117.HEIC",
+    "locator": {
+      "file": "IMG_3117.HEIC"
+    },
+    "verification": "Project and authorship supplied by user; descriptions visually checked. Source filename order is not travel chronology. Original embedded lettering retained; no date inferred from metadata."
+  },
+  "italy-3118": {
+    "image": "italy-3118.jpg",
+    "fallback": "italy-3118.jpg",
+    "width": 1920,
+    "height": 2560,
+    "alt": "绘画、雕塑与石材组成的室内装饰。",
+    "source": "素材/托斯卡纳与西西里/IMG_3118.HEIC",
+    "locator": {
+      "file": "IMG_3118.HEIC"
+    },
+    "verification": "Project and authorship supplied by user; descriptions visually checked. Source filename order is not travel chronology. Original embedded lettering retained; no date inferred from metadata."
+  },
+  "italy-3119": {
+    "image": "italy-3119.jpg",
+    "fallback": "italy-3119.jpg",
+    "width": 1919,
+    "height": 2560,
+    "alt": "一位行人走过停着自行车的广场。",
+    "source": "素材/托斯卡纳与西西里/IMG_3119.JPG",
+    "locator": {
+      "file": "IMG_3119.JPG"
+    },
+    "verification": "Project and authorship supplied by user; descriptions visually checked. Source filename order is not travel chronology. Original embedded lettering retained; no date inferred from metadata."
+  },
+  "italy-3120": {
+    "image": "italy-3120.jpg",
+    "fallback": "italy-3120.jpg",
+    "width": 1919,
+    "height": 2560,
+    "alt": "楼宇之间露出的佛罗伦萨大教堂穹顶。",
+    "source": "素材/托斯卡纳与西西里/IMG_3120.JPG",
+    "locator": {
+      "file": "IMG_3120.JPG"
+    },
+    "verification": "Project and authorship supplied by user; descriptions visually checked. Source filename order is not travel chronology. Original embedded lettering retained; no date inferred from metadata."
+  },
+  "italy-3121": {
+    "image": "italy-3121.jpg",
+    "fallback": "italy-3121.jpg",
+    "width": 1919,
+    "height": 2560,
+    "alt": "街角石阶上坐着的人。",
+    "source": "素材/托斯卡纳与西西里/IMG_3121.JPG",
+    "locator": {
+      "file": "IMG_3121.JPG"
+    },
+    "verification": "Project and authorship supplied by user; descriptions visually checked. Source filename order is not travel chronology. Original embedded lettering retained; no date inferred from metadata."
+  },
+  "italy-3122": {
+    "image": "italy-3122.jpg",
+    "fallback": "italy-3122.jpg",
+    "width": 1919,
+    "height": 2560,
+    "alt": "墙上的小龛与停靠的自行车。",
+    "source": "素材/托斯卡纳与西西里/IMG_3122.JPG",
+    "locator": {
+      "file": "IMG_3122.JPG"
+    },
+    "verification": "Project and authorship supplied by user; descriptions visually checked. Source filename order is not travel chronology. Original embedded lettering retained; no date inferred from metadata."
+  },
+  "italy-3123": {
+    "image": "italy-3123.jpg",
+    "fallback": "italy-3123.jpg",
+    "width": 1921,
+    "height": 2560,
+    "alt": "旧书刊摊上陈列的杂志与印刷品。",
+    "source": "素材/托斯卡纳与西西里/IMG_3123.HEIC",
+    "locator": {
+      "file": "IMG_3123.HEIC"
+    },
+    "verification": "Project and authorship supplied by user; descriptions visually checked. Source filename order is not travel chronology. Original embedded lettering retained; no date inferred from metadata."
+  },
+  "italy-3124": {
+    "image": "italy-3124.jpg",
+    "fallback": "italy-3124.jpg",
+    "width": 1707,
+    "height": 2560,
+    "alt": "教堂中的黑白立柱与拼花地面。",
+    "source": "素材/托斯卡纳与西西里/IMG_3124.HEIC",
+    "locator": {
+      "file": "IMG_3124.HEIC"
+    },
+    "verification": "Project and authorship supplied by user; descriptions visually checked. Source filename order is not travel chronology. Original embedded lettering retained; no date inferred from metadata."
+  },
+  "italy-3125": {
+    "image": "italy-3125.jpg",
+    "fallback": "italy-3125.jpg",
+    "width": 1920,
+    "height": 2560,
+    "alt": "没有屋顶的石墙之间，人们正在参观。",
+    "source": "素材/托斯卡纳与西西里/IMG_3125.HEIC",
+    "locator": {
+      "file": "IMG_3125.HEIC"
+    },
+    "verification": "Project and authorship supplied by user; descriptions visually checked. Source filename order is not travel chronology. Original embedded lettering retained; no date inferred from metadata."
+  },
+  "italy-3126": {
+    "image": "italy-3126.jpg",
+    "fallback": "italy-3126.jpg",
+    "width": 1920,
+    "height": 2560,
+    "alt": "几个人穿着带有纹章的服装站在门口。",
+    "source": "素材/托斯卡纳与西西里/IMG_3126.HEIC",
+    "locator": {
+      "file": "IMG_3126.HEIC"
+    },
+    "verification": "Project and authorship supplied by user; descriptions visually checked. Source filename order is not travel chronology. Original embedded lettering retained; no date inferred from metadata."
+  },
+  "italy-3127": {
+    "image": "italy-3127.jpg",
+    "fallback": "italy-3127.jpg",
+    "width": 1920,
+    "height": 2560,
+    "alt": "举着黄色旗帜的人走过街巷。",
+    "source": "素材/托斯卡纳与西西里/IMG_3127.HEIC",
+    "locator": {
+      "file": "IMG_3127.HEIC"
+    },
+    "verification": "Project and authorship supplied by user; descriptions visually checked. Source filename order is not travel chronology. Original embedded lettering retained; no date inferred from metadata."
+  },
+  "italy-3128": {
+    "image": "italy-3128.jpg",
+    "fallback": "italy-3128.jpg",
+    "width": 1920,
+    "height": 2560,
+    "alt": "一张带着邮票图案的纸被举在画面前。",
+    "source": "素材/托斯卡纳与西西里/IMG_3128.HEIC",
+    "locator": {
+      "file": "IMG_3128.HEIC"
+    },
+    "verification": "Project and authorship supplied by user; descriptions visually checked. Source filename order is not travel chronology. Original embedded lettering retained; no date inferred from metadata."
+  },
+  "italy-3129": {
+    "image": "italy-3129.jpg",
+    "fallback": "italy-3129.jpg",
+    "width": 1920,
+    "height": 2560,
+    "alt": "丝柏、橄榄树与远处的农庄。",
+    "source": "素材/托斯卡纳与西西里/IMG_3129.JPG",
+    "locator": {
+      "file": "IMG_3129.JPG"
+    },
+    "verification": "Project and authorship supplied by user; descriptions visually checked. Source filename order is not travel chronology. Original embedded lettering retained; no date inferred from metadata."
+  },
+  "italy-3130": {
+    "image": "italy-3130.jpg",
+    "fallback": "italy-3130.jpg",
+    "width": 1707,
+    "height": 2560,
+    "alt": "石拱与墙面上的浮雕细节。",
+    "source": "素材/托斯卡纳与西西里/IMG_3130.JPG",
+    "locator": {
+      "file": "IMG_3130.JPG"
+    },
+    "verification": "Project and authorship supplied by user; descriptions visually checked. Source filename order is not travel chronology. Original embedded lettering retained; no date inferred from metadata."
+  },
+  "italy-3131": {
+    "image": "italy-3131.jpg",
+    "fallback": "italy-3131.jpg",
+    "width": 1707,
+    "height": 2560,
+    "alt": "石柱边风化的动物雕刻。",
+    "source": "素材/托斯卡纳与西西里/IMG_3131.JPG",
+    "locator": {
+      "file": "IMG_3131.JPG"
+    },
+    "verification": "Project and authorship supplied by user; descriptions visually checked. Source filename order is not travel chronology. Original embedded lettering retained; no date inferred from metadata."
+  },
+  "italy-3132": {
+    "image": "italy-3132.jpg",
+    "fallback": "italy-3132.jpg",
+    "width": 2560,
+    "height": 1440,
+    "alt": "田野中的农舍与通向它的土路。",
+    "source": "素材/托斯卡纳与西西里/IMG_3132.HEIC",
+    "locator": {
+      "file": "IMG_3132.HEIC"
+    },
+    "verification": "Project and authorship supplied by user; descriptions visually checked. Source filename order is not travel chronology. Original embedded lettering retained; no date inferred from metadata."
+  },
+  "italy-3133": {
+    "image": "italy-3133.jpg",
+    "fallback": "italy-3133.jpg",
+    "width": 2560,
+    "height": 1440,
+    "alt": "田地边，细长的丝柏排列成线。",
+    "source": "素材/托斯卡纳与西西里/IMG_3133.HEIC",
+    "locator": {
+      "file": "IMG_3133.HEIC"
+    },
+    "verification": "Project and authorship supplied by user; descriptions visually checked. Source filename order is not travel chronology. Original embedded lettering retained; no date inferred from metadata."
+  },
+  "italy-3134": {
+    "image": "italy-3134.jpg",
+    "fallback": "italy-3134.jpg",
+    "width": 1707,
+    "height": 2560,
+    "alt": "一匹白马低头在树边吃草。",
+    "source": "素材/托斯卡纳与西西里/IMG_3134.JPG",
+    "locator": {
+      "file": "IMG_3134.JPG"
+    },
+    "verification": "Project and authorship supplied by user; descriptions visually checked. Source filename order is not travel chronology. Original embedded lettering retained; no date inferred from metadata."
+  },
+  "italy-3135": {
+    "image": "italy-3135.jpg",
+    "fallback": "italy-3135.jpg",
+    "width": 1919,
+    "height": 2560,
+    "alt": "草地上一匹朝向镜头的白马。",
+    "source": "素材/托斯卡纳与西西里/IMG_3135.JPG",
+    "locator": {
+      "file": "IMG_3135.JPG"
+    },
+    "verification": "Project and authorship supplied by user; descriptions visually checked. Source filename order is not travel chronology. Original embedded lettering retained; no date inferred from metadata."
+  },
+  "italy-3136": {
+    "image": "italy-3136.jpg",
+    "fallback": "italy-3136.jpg",
+    "width": 1920,
+    "height": 2560,
+    "alt": "水流沿着层层浅色岩石落下。",
+    "source": "素材/托斯卡纳与西西里/IMG_3136.HEIC",
+    "locator": {
+      "file": "IMG_3136.HEIC"
+    },
+    "verification": "Project and authorship supplied by user; descriptions visually checked. Source filename order is not travel chronology. Original embedded lettering retained; no date inferred from metadata."
+  },
+  "italy-3137": {
+    "image": "italy-3137.jpg",
+    "fallback": "italy-3137.jpg",
+    "width": 1919,
+    "height": 2560,
+    "alt": "一个人牵着一群狗走过街边。",
+    "source": "素材/托斯卡纳与西西里/IMG_3137.JPG",
+    "locator": {
+      "file": "IMG_3137.JPG"
+    },
+    "verification": "Project and authorship supplied by user; descriptions visually checked. Source filename order is not travel chronology. Original embedded lettering retained; no date inferred from metadata."
+  },
+  "italy-3138": {
+    "image": "italy-3138.jpg",
+    "fallback": "italy-3138.jpg",
+    "width": 1919,
+    "height": 2560,
+    "alt": "墙面上狮子形状的雕刻。",
+    "source": "素材/托斯卡纳与西西里/IMG_3138.JPG",
+    "locator": {
+      "file": "IMG_3138.JPG"
+    },
+    "verification": "Project and authorship supplied by user; descriptions visually checked. Source filename order is not travel chronology. Original embedded lettering retained; no date inferred from metadata."
+  },
+  "italy-3139": {
+    "image": "italy-3139.jpg",
+    "fallback": "italy-3139.jpg",
+    "width": 1921,
+    "height": 2560,
+    "alt": "从高处俯看夜色中的街道与车辆。",
+    "source": "素材/托斯卡纳与西西里/IMG_3139.HEIC",
+    "locator": {
+      "file": "IMG_3139.HEIC"
+    },
+    "verification": "Project and authorship supplied by user; descriptions visually checked. Source filename order is not travel chronology. Original embedded lettering retained; no date inferred from metadata."
+  },
+  "italy-3140": {
+    "image": "italy-3140.jpg",
+    "fallback": "italy-3140.jpg",
+    "width": 1919,
+    "height": 2560,
+    "alt": "斗兽场前，一位穿蓝色裙子的人回头看。",
+    "source": "素材/托斯卡纳与西西里/IMG_3140.JPG",
+    "locator": {
+      "file": "IMG_3140.JPG"
+    },
+    "verification": "Project and authorship supplied by user; descriptions visually checked. Source filename order is not travel chronology. Original embedded lettering retained; no date inferred from metadata."
+  },
+  "italy-3141": {
+    "image": "italy-3141.jpg",
+    "fallback": "italy-3141.jpg",
+    "width": 1920,
+    "height": 2560,
+    "alt": "街上低头看手中东西的人与来往行人。",
+    "source": "素材/托斯卡纳与西西里/IMG_3141.HEIC",
+    "locator": {
+      "file": "IMG_3141.HEIC"
+    },
+    "verification": "Project and authorship supplied by user; descriptions visually checked. Source filename order is not travel chronology. Original embedded lettering retained; no date inferred from metadata."
+  },
+  "italy-3142": {
+    "image": "italy-3142.jpg",
+    "fallback": "italy-3142.jpg",
+    "width": 1920,
+    "height": 2560,
+    "alt": "城市街道上一辆装甲车。",
+    "source": "素材/托斯卡纳与西西里/IMG_3142.HEIC",
+    "locator": {
+      "file": "IMG_3142.HEIC"
+    },
+    "verification": "Project and authorship supplied by user; descriptions visually checked. Source filename order is not travel chronology. Original embedded lettering retained; no date inferred from metadata."
+  },
+  "italy-3143": {
+    "image": "italy-3143.jpg",
+    "fallback": "italy-3143.jpg",
+    "width": 1921,
+    "height": 2560,
+    "alt": "石板路上站着的幼童。",
+    "source": "素材/托斯卡纳与西西里/IMG_3143.HEIC",
+    "locator": {
+      "file": "IMG_3143.HEIC"
+    },
+    "verification": "Project and authorship supplied by user; descriptions visually checked. Source filename order is not travel chronology. Original embedded lettering retained; no date inferred from metadata."
+  },
+  "italy-3144": {
+    "image": "italy-3144.jpg",
+    "fallback": "italy-3144.jpg",
+    "width": 1919,
+    "height": 2560,
+    "alt": "一个人坐在停靠街边的浅色踏板车上。",
+    "source": "素材/托斯卡纳与西西里/IMG_3144.JPG",
+    "locator": {
+      "file": "IMG_3144.JPG"
+    },
+    "verification": "Project and authorship supplied by user; descriptions visually checked. Source filename order is not travel chronology. Original embedded lettering retained; no date inferred from metadata."
+  },
+  "italy-3145": {
+    "image": "italy-3145.jpg",
+    "fallback": "italy-3145.jpg",
+    "width": 1707,
+    "height": 2560,
+    "alt": "方尖碑、喷泉与柱廊建筑的黑白画面。",
+    "source": "素材/托斯卡纳与西西里/IMG_3145.JPG",
+    "locator": {
+      "file": "IMG_3145.JPG"
+    },
+    "verification": "Project and authorship supplied by user; descriptions visually checked. Source filename order is not travel chronology. Original embedded lettering retained; no date inferred from metadata."
+  },
+  "italy-3151": {
+    "image": "italy-3151.jpg",
+    "fallback": "italy-3151.jpg",
+    "width": 1920,
+    "height": 2560,
+    "alt": "鱼摊上摆放的鱼与长长的鱼喙。",
+    "source": "素材/托斯卡纳与西西里/IMG_3151.HEIC",
+    "locator": {
+      "file": "IMG_3151.HEIC"
+    },
+    "verification": "Project and authorship supplied by user; descriptions visually checked. Source filename order is not travel chronology. Original embedded lettering retained; no date inferred from metadata."
   }
 }
